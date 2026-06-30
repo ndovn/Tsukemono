@@ -1,0 +1,6 @@
+{
+  "name": "Umi no Sachi",
+  "description": "An elegant, interactive Japanese restaurant experience in Melbourne, featuring omakase dining, reservations, and interactive aged-seafood menus.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
